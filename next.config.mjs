@@ -56,6 +56,14 @@ const nextConfig = {
     ];
   },
 
+  // Smart business cards (NFC + QR): short links to the static pages in public/cards/.
+  async rewrites() {
+    return [
+      { source: '/bahr', destination: '/cards/bahr.html' },
+      { source: '/reda', destination: '/cards/reda.html' },
+    ];
+  },
+
   async headers() {
     return [
       {
